@@ -1,0 +1,38 @@
+{
+  "name": "authsaas-sdk",
+  "version": "1.0.0",
+  "description": "Official SDK for AuthSaaS — Authentication as a Service untuk developer Indonesia",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "test": "node test/basic.js"
+  },
+  "keywords": [
+    "auth",
+    "authentication",
+    "saas",
+    "jwt",
+    "otp",
+    "indonesia"
+  ],
+  "author": "AuthSaaS",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
